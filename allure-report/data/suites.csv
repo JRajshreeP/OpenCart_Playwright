@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2762","User login test @master @sanity @regression","chromium","Thu Nov 27 12:06:02 IST 2025","passed","Thu Nov 27 12:06:05 IST 2025","","loginTest.spec.ts","",""
+"","1825","User login test","chromium","Thu Nov 27 09:37:32 IST 2025","failed","Thu Nov 27 09:37:33 IST 2025","","loginTest.spec.ts","",""
+"","5450","User Registration test","chromium","Wed Nov 26 15:14:30 IST 2025","passed","Wed Nov 26 15:14:36 IST 2025","","accountResg.spec.ts","",""
